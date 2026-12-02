@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Il kit del mio locale</title>
+  <meta name="description" content="Cinque strumenti per organizzare un bar o un ristorante: piantina, turni, scorte e ordini, check-list e procedure, reclami e recensioni.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='2' width='20' height='28' rx='2' fill='%23fff' stroke='%231D2A4D' stroke-width='2'/%3E%3Cpath d='M10 10h12M10 15h12M10 20h8' stroke='%23BE1E2D' stroke-width='2.5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Barlow+Condensed:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="home">
+  <header class="intro-home">
+    <p class="corso" id="corso"></p>
+    <h1>Il kit del mio locale</h1>
+    <p class="sottotitolo">Cinque strumenti per organizzare un bar o un ristorante. Scegli il tuo kit e compilalo lezione dopo lezione.</p>
+  </header>
+
+  <main>
+    <section class="binario" aria-labelledby="titolo-kit">
+      <h2 id="titolo-kit" class="nascosto">Scegli il tuo kit</h2>
+      <ol class="comande" id="comande"></ol>
+      <p class="nota" id="nota-salvataggio"></p>
+    </section>
+
+    <section class="strumenti" aria-labelledby="titolo-strumenti">
+      <h2 id="titolo-strumenti">Cosa c'è in ogni kit</h2>
+      <ol class="elenco-strumenti">
+        <li>
+          <h3>Locale e piantina</h3>
+          <p>La scheda del locale, la piantina a quadretti con i metri quadri di ogni zona, i percorsi e le attrezzature.</p>
+        </li>
+        <li>
+          <h3>Turni</h3>
+          <p>Quante persone servono in ogni fascia oraria e il piano dei turni della settimana, con il conto delle ore.</p>
+        </li>
+        <li>
+          <h3>Scorte e ordini</h3>
+          <p>Fornitori e prodotti. Il kit calcola quanto ordinare e prepara il messaggio da mandare al fornitore.</p>
+        </li>
+        <li>
+          <h3>Check-list e procedure</h3>
+          <p>Le liste di apertura e chiusura da spuntare e le procedure standard scritte passo per passo.</p>
+        </li>
+        <li>
+          <h3>Reclami e recensioni</h3>
+          <p>I quattro passi per gestire un reclamo, il registro dei reclami e le risposte tipo alle recensioni.</p>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="piede"><p id="piede-testo"></p></footer>
+
+  <script src="config.js"></script>
+  <script src="assets/common.js"></script>
+  <script src="assets/storage.js"></script>
+  <script src="assets/home.js"></script>
+</body>
+</html>
